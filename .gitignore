@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Local runtime data, built on the device and not committed
+emergency-db/
+emergency-library/
+noah-history/
+*.db
+*.db-wal
+*.db-shm
+*.corrupt-*
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+*.swp
+
+# Backup and scratch files
+*.bak
+
+# Test output (screenshots and eval runs)
+software/shots/
+software/tests/eval/results_*/
