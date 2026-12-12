@@ -1,0 +1,29 @@
+{
+  "@name": "Shqip + English",
+  "@pair": ["sq", "en"],
+  "@about": "Albanian and English side by side. A key that is not here is the Albanian text and the English one joined by \" · \"; the keys here are written for places where the two joined would not fit.",
+
+  "common.confirm_delete": "Ta fshij «{title}»? po + ENTER · Delete it? yes + ENTER",
+  "chat.docs": {"one": "{n} dokument · document", "other": "{n} dokumente · documents"},
+  "chat.exchange_of": "Përgjigjja · Reply {i}/{n}",
+  "chat.page_of": "Faqja · Page {p}/{pages}",
+  "history.docs_short": "{n} dok. · docs",
+
+  "model.resume-offer": "{name} mungon · is missing.  ENTER: {other}  ·  ESC: jo · no",
+  "model.resume-none": "{name} mungon, s'ka tjetër · is missing, no other model",
+  "model.resume-offer-load": "{name} s'u ngarkua · didn't load.  ENTER: {other}  ·  ESC: jo · no",
+
+  "lib.documents": {"one": "{n} dokument · document", "other": "{n} dokumente · documents"},
+  "lib.pages": {"one": "{n} faqe · page", "other": "{n} faqe · pages"},
+  "lib.parts": {"one": "{n} pjesë · part", "other": "{n} pjesë · parts"},
+  "lib.partly": "pjesërisht · partly ({n} of {total})",
+
+  "usb.checksum": "✓ kontroll · checksum",
+  "usb.problem.safetensors": "safetensors: duhet GGUF · needs GGUF",
+  "mi.copy": "Po kopjoj {name}{pct} · Copying {name}{pct}   (ESC ndalon · stops)",
+  "mi.unchecked": "{name} s'ka kontroll. Ta instaloj? po + ENTER · No checksum. Install? yes + ENTER",
+
+  "diag.n_models": {"one": "{n} model", "other": "{n} modele · models"},
+  "diag.free": "{size} të lira · free",
+  "units.duration_d": "{d} d {h} h"
+}
